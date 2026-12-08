@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layered Security- Introducing the Model</title>
+<style>html, body { width: 100%; height: 100%; margin: 0; background: #000; } video { display: block; }</style>
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<video id="video" controls autoplay preload="auto" width="100%" height="100%" ></video>
+<script>
+    var video = document.getElementById("video");
+    var videoSrc = "https://d2hqlhbe1d8j2s.cloudfront.net/kmbs/segment/40b195a169f647839336bcdb58b7522d/hls/1795536092573/40b195a169f647839336bcdb58b7522d.m3u8";
+    if (video.canPlayType("application/vnd.apple.mpegurl")) {
+        video.src = videoSrc;
+    } else if (Hls.isSupported()) {
+        var hls = new Hls();
+        hls.loadSource(videoSrc);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, function () {
+            video.play().catch(function () { /* Playback can start from the controls. */ });
+        });
+    }
+</script>
+</body>
+</html>
