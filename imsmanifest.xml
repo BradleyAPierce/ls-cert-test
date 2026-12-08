@@ -6,7 +6,7 @@
     <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
       <general>
         <title>
-          <langstring xml:lang="x-none">Layered Security- Introducing the Model</langstring>
+          <langstring xml:lang="x-none">02 Layered Security- Introducing the Model</langstring>
         </title>
       </general>
       <lifecycle>
@@ -52,9 +52,9 @@
   </metadata>
   <organizations default="02_Layered_Security-_Introducing_the_Model_ORG">
     <organization identifier="02_Layered_Security-_Introducing_the_Model_ORG">
-      <title>Layered Security- Introducing the Model</title>
+      <title>02 Layered Security- Introducing the Model</title>
       <item identifier="_02_Layered_Security-_Introducing_the_Model_SCO" isvisible="true" identifierref="__5jlPvKNQvdW_RES">
-        <title>Layered Security- Introducing the Model</title>
+        <title>02 Layered Security- Introducing the Model</title>
       </item>
     </organization>
   </organizations>
